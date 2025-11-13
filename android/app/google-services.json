@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "887311890489",
+    "project_id": "hisaab-99407",
+    "storage_bucket": "hisaab-99407.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887311890489:android:54f085b0334fa4991eb5e8",
+        "android_client_info": {
+          "package_name": "com.example.hisaaab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDTm0kQDD797fgSaueuq5Oo7QYP81t4QY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887311890489:android:75957270c69fc80a1eb5e8",
+        "android_client_info": {
+          "package_name": "com.hisaab.hisaab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDTm0kQDD797fgSaueuq5Oo7QYP81t4QY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
