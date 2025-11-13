@@ -285,6 +285,19 @@ For issues, questions, or suggestions:
 **Developer**: AJAY IRLE  
 **Email**: ajay.irle321@gmail.com  
 **LINKEDIN**: www.linkedin.com/in/ajay-irle-0505aj
----
 
 Made with ❤️ by Ajay
+
+**SCREENSHOTS**
+
+<img width="422" height="969" alt="Screenshot 2025-11-13 214928" src="https://github.com/user-attachments/assets/50759ad1-c668-4825-b85d-f2683131a53b" />
+
+<img width="497" height="925" alt="Screenshot 2025-11-13 215015" src="https://github.com/user-attachments/assets/25f629f1-1b40-49bb-b6be-6f498534dd8a" />
+
+<img width="286" height="313" alt="Screenshot 2025-11-13 215053" src="https://github.com/user-attachments/assets/e43d9601-9c83-46d4-97ca-19ce9ce81e98" />
+
+<img width="491" height="962" alt="Screenshot 2025-11-13 215310" src="https://github.com/user-attachments/assets/25956203-fe34-4768-95bb-7013988253a1" />
+
+
+
+
